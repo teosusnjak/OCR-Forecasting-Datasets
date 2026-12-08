@@ -1,0 +1,483 @@
+vintage,target_quarter,horizon,calibration,model,published_rate,realised_rate,prediction
+2018-05,2018Q2,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.7725
+2018-05,2018Q2,1,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,1.8625
+2018-05,2018Q3,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.77,1.75,1.806625
+2018-05,2018Q3,2,short_horizon,Short-calibrated inertial Taylor,1.77,1.75,1.973125
+2018-05,2018Q4,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.8,1.75,1.85813125
+2018-05,2018Q4,3,short_horizon,Short-calibrated inertial Taylor,1.8,1.75,2.06715625
+2018-05,2019Q1,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.82,1.75,1.9019115625
+2018-05,2019Q1,4,short_horizon,Short-calibrated inertial Taylor,1.82,1.75,2.1470828125
+2018-05,2019Q2,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.85,1.6016483516483515,1.9391248281250002
+2018-05,2019Q2,5,short_horizon,Short-calibrated inertial Taylor,1.85,1.6016483516483515,2.215020390625
+2018-05,2019Q3,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.88,1.201086956521739,1.9707561039062504
+2018-05,2019Q3,6,short_horizon,Short-calibrated inertial Taylor,1.88,1.201086956521739,2.27276733203125
+2018-05,2019Q4,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.93,1.0,2.0351426883203128
+2018-05,2019Q4,7,short_horizon,Short-calibrated inertial Taylor,1.93,1.0,2.336852232226563
+2018-05,2020Q1,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.98,0.8681318681318682,2.1048712850722655
+2018-05,2020Q1,8,short_horizon,Short-calibrated inertial Taylor,1.98,0.8681318681318682,2.4063243973925785
+2018-05,2020Q2,9,pooled_medium,Pooled medium-horizon inertial Taylor,2.07,0.25,2.1791405923114255
+2018-05,2020Q2,9,short_horizon,Short-calibrated inertial Taylor,2.07,0.25,2.480375737783692
+2018-05,2020Q3,10,pooled_medium,Pooled medium-horizon inertial Taylor,2.16,0.25,2.2422695034647115
+2018-05,2020Q3,10,short_horizon,Short-calibrated inertial Taylor,2.16,0.25,2.543319377116138
+2018-05,2020Q4,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.25,0.25,2.310929077945005
+2018-05,2020Q4,11,short_horizon,Short-calibrated inertial Taylor,2.25,0.25,2.6118214705487177
+2018-05,2021Q1,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.34,0.25,2.3692897162532542
+2018-05,2021Q1,12,short_horizon,Short-calibrated inertial Taylor,2.34,0.25,2.67004824996641
+2018-05,2021Q2,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.43,0.25,2.4188962588152663
+2018-05,2021Q2,13,short_horizon,Short-calibrated inertial Taylor,2.43,0.25,2.7195410124714487
+2018-08,2018Q3,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.735
+2018-08,2018Q3,1,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,1.8475000000000001
+2018-08,2018Q4,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.77475
+2018-08,2018Q4,2,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,1.9603750000000002
+2018-08,2019Q1,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.8085375000000001
+2018-08,2019Q1,3,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,2.05631875
+2018-08,2019Q2,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.6016483516483515,1.874756875
+2018-08,2019Q2,4,short_horizon,Short-calibrated inertial Taylor,1.75,1.6016483516483515,2.1528709375
+2018-08,2019Q3,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.201086956521739,1.94604334375
+2018-08,2019Q3,5,short_horizon,Short-calibrated inertial Taylor,1.75,1.201086956521739,2.2499402968749997
+2018-08,2019Q4,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.0,2.0291368421875
+2018-08,2019Q4,6,short_horizon,Short-calibrated inertial Taylor,1.75,1.0,2.33244925234375
+2018-08,2020Q1,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,0.8681318681318682,2.099766315859375
+2018-08,2020Q1,7,short_horizon,Short-calibrated inertial Taylor,1.75,0.8681318681318682,2.4025818644921872
+2018-08,2020Q2,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.81,0.25,2.1598013684804687
+2018-08,2020Q2,8,short_horizon,Short-calibrated inertial Taylor,1.81,0.25,2.462194584818359
+2018-08,2020Q3,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.88,0.25,2.2258311632083982
+2018-08,2020Q3,9,short_horizon,Short-calibrated inertial Taylor,1.88,0.25,2.527865397095605
+2018-08,2020Q4,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.96,0.25,2.2819564887271384
+2018-08,2020Q4,10,short_horizon,Short-calibrated inertial Taylor,1.96,0.25,2.5836855875312645
+2018-08,2021Q1,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.05,0.25,2.3446630154180674
+2018-08,2021Q1,11,short_horizon,Short-calibrated inertial Taylor,2.05,0.25,2.646132749401575
+2018-08,2021Q2,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.16,0.25,2.3979635631053573
+2018-08,2021Q2,12,short_horizon,Short-calibrated inertial Taylor,2.16,0.25,2.699212836991339
+2018-08,2021Q3,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.27,0.25,2.4357690286395535
+2018-08,2021Q3,13,short_horizon,Short-calibrated inertial Taylor,2.27,0.25,2.759330911442638
+2018-11,2018Q4,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.8475000000000001
+2018-11,2018Q4,1,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,1.9375
+2018-11,2019Q1,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.945375
+2018-11,2019Q1,2,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,2.111875
+2018-11,2019Q2,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.6016483516483515,2.05106875
+2018-11,2019Q2,3,short_horizon,Short-calibrated inertial Taylor,1.75,1.6016483516483515,2.2600937500000002
+2018-11,2019Q3,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.201086956521739,2.0959084375000003
+2018-11,2019Q3,4,short_horizon,Short-calibrated inertial Taylor,1.75,1.201086956521739,2.3410796875
+2018-11,2019Q4,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.0,2.1490221718750004
+2018-11,2019Q4,5,short_horizon,Short-calibrated inertial Taylor,1.75,1.0,2.424917734375
+2018-11,2020Q1,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,0.8681318681318682,2.2016688460937504
+2018-11,2020Q1,6,short_horizon,Short-calibrated inertial Taylor,1.75,0.8681318681318682,2.48118007421875
+2018-11,2020Q2,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.81,0.25,2.2764185191796877
+2018-11,2020Q2,7,short_horizon,Short-calibrated inertial Taylor,1.81,0.25,2.5590030630859375
+2018-11,2020Q3,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.88,0.25,2.3399557413027345
+2018-11,2020Q3,8,short_horizon,Short-calibrated inertial Taylor,1.88,0.25,2.625152603623047
+2018-11,2020Q4,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.96,0.25,2.4314623801073245
+2018-11,2020Q4,9,short_horizon,Short-calibrated inertial Taylor,1.96,0.25,2.6963797130795903
+2018-11,2021Q1,10,pooled_medium,Pooled medium-horizon inertial Taylor,2.05,0.25,2.5242430230912256
+2018-11,2021Q1,10,short_horizon,Short-calibrated inertial Taylor,2.05,0.25,2.7719227561176516
+2018-11,2021Q2,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.16,0.25,2.603106569627542
+2018-11,2021Q2,11,short_horizon,Short-calibrated inertial Taylor,2.16,0.25,2.836134342700004
+2018-11,2021Q3,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.27,0.25,2.6626405841834107
+2018-11,2021Q3,12,short_horizon,Short-calibrated inertial Taylor,2.27,0.25,2.9057141912950035
+2018-11,2021Q4,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.41,0.5896739130434783,2.698244496555899
+2018-11,2021Q4,13,short_horizon,Short-calibrated inertial Taylor,2.41,0.5896739130434783,2.9498570626007528
+2019-02,2019Q1,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.75,1.8325
+2019-02,2019Q1,1,short_horizon,Short-calibrated inertial Taylor,1.75,1.75,1.8775000000000002
+2019-02,2019Q2,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.6016483516483515,1.887625
+2019-02,2019Q2,2,short_horizon,Short-calibrated inertial Taylor,1.75,1.6016483516483515,1.9708750000000002
+2019-02,2019Q3,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.201086956521739,1.8894812500000002
+2019-02,2019Q3,3,short_horizon,Short-calibrated inertial Taylor,1.75,1.201086956521739,2.00524375
+2019-02,2019Q4,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,1.0,1.9210590625000001
+2019-02,2019Q4,4,short_horizon,Short-calibrated inertial Taylor,1.75,1.0,2.0644571875
+2019-02,2020Q1,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.75,0.8681318681318682,2.0154002031250005
+2019-02,2020Q1,5,short_horizon,Short-calibrated inertial Taylor,1.75,0.8681318681318682,2.159788609375
+2019-02,2020Q2,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.77,0.25,2.1255901726562505
+2019-02,2020Q2,6,short_horizon,Short-calibrated inertial Taylor,1.77,0.25,2.27082031796875
+2019-02,2020Q3,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.8,0.25,2.219251646757813
+2019-02,2020Q3,7,short_horizon,Short-calibrated inertial Taylor,1.8,0.25,2.3651972702734376
+2019-02,2020Q4,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.84,0.25,2.313863899744141
+2019-02,2020Q4,8,short_horizon,Short-calibrated inertial Taylor,1.84,0.25,2.460417679732422
+2019-02,2021Q1,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.89,0.25,2.40928431478252
+2019-02,2021Q1,9,short_horizon,Short-calibrated inertial Taylor,1.89,0.25,2.5563550277725584
+2019-02,2021Q2,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.97,0.25,2.4903916675651425
+2019-02,2021Q2,10,short_horizon,Short-calibrated inertial Taylor,1.97,0.25,2.637901773606675
+2019-02,2021Q3,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.07,0.25,2.5593329174303716
+2019-02,2021Q3,11,short_horizon,Short-calibrated inertial Taylor,2.07,0.25,2.707216507565674
+2019-02,2021Q4,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.21,0.5896739130434783,2.602932979815816
+2019-02,2021Q4,12,short_horizon,Short-calibrated inertial Taylor,2.21,0.5896739130434783,2.751134031430823
+2019-02,2022Q1,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.36,0.8527777777777777,2.654993032843444
+2019-02,2022Q1,13,short_horizon,Short-calibrated inertial Taylor,2.36,0.8527777777777777,2.8034639267161996
+2019-05,2019Q2,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.74,1.6016483516483515,1.6125
+2019-05,2019Q2,1,short_horizon,Short-calibrated inertial Taylor,1.74,1.6016483516483515,1.68
+2019-05,2019Q3,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.59,1.201086956521739,1.663125
+2019-05,2019Q3,2,short_horizon,Short-calibrated inertial Taylor,1.59,1.201086956521739,1.788
+2019-05,2019Q4,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.48,1.0,1.73615625
+2019-05,2019Q4,3,short_horizon,Short-calibrated inertial Taylor,1.48,1.0,1.9098000000000002
+2019-05,2020Q1,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.41,0.8681318681318682,1.8657328125000001
+2019-05,2020Q1,4,short_horizon,Short-calibrated inertial Taylor,1.41,0.8681318681318682,2.05833
+2019-05,2020Q2,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.38,0.25,1.9458728906250002
+2019-05,2020Q2,5,short_horizon,Short-calibrated inertial Taylor,1.38,0.25,2.1545805000000002
+2019-05,2020Q3,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.36,0.25,2.0364919570312505
+2019-05,2020Q3,6,short_horizon,Short-calibrated inertial Taylor,1.36,0.25,2.236393425
+2019-05,2020Q4,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.36,0.25,2.128518163476563
+2019-05,2020Q4,7,short_horizon,Short-calibrated inertial Taylor,1.36,0.25,2.32093441125
+2019-05,2021Q1,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.38,0.25,2.2442404389550785
+2019-05,2021Q1,8,short_horizon,Short-calibrated inertial Taylor,1.38,0.25,2.4077942495625
+2019-05,2021Q2,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.44,0.25,2.357604373111817
+2019-05,2021Q2,9,short_horizon,Short-calibrated inertial Taylor,1.44,0.25,2.4966251121281253
+2019-05,2021Q3,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.53,0.25,2.4689637171450443
+2019-05,2021Q3,10,short_horizon,Short-calibrated inertial Taylor,1.53,0.25,2.587131345308906
+2019-05,2021Q4,11,pooled_medium,Pooled medium-horizon inertial Taylor,1.67,0.5896739130434783,2.526119159573288
+2019-05,2021Q4,11,short_horizon,Short-calibrated inertial Taylor,1.67,0.5896739130434783,2.6490616435125705
+2019-05,2022Q1,12,pooled_medium,Pooled medium-horizon inertial Taylor,1.81,0.8527777777777777,2.589701285637295
+2019-05,2022Q1,12,short_horizon,Short-calibrated inertial Taylor,1.81,0.8527777777777777,2.716702396985685
+2019-05,2022Q2,13,pooled_medium,Pooled medium-horizon inertial Taylor,1.93,1.637362637362637,2.643746092791701
+2019-05,2022Q2,13,short_horizon,Short-calibrated inertial Taylor,1.93,1.637362637362637,2.7741970374378324
+2019-08,2019Q3,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.39,1.201086956521739,1.105
+2019-08,2019Q3,1,short_horizon,Short-calibrated inertial Taylor,1.39,1.201086956521739,1.195
+2019-08,2019Q4,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.21,1.0,1.20925
+2019-08,2019Q4,2,short_horizon,Short-calibrated inertial Taylor,1.21,1.0,1.37575
+2019-08,2020Q1,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.08,0.8681318681318682,1.3653625
+2019-08,2020Q1,3,short_horizon,Short-calibrated inertial Taylor,1.08,0.8681318681318682,1.5743875
+2019-08,2020Q2,4,pooled_medium,Pooled medium-horizon inertial Taylor,0.97,0.25,1.4830581250000003
+2019-08,2020Q2,4,short_horizon,Short-calibrated inertial Taylor,0.97,0.25,1.7282293750000002
+2019-08,2020Q3,5,pooled_medium,Pooled medium-horizon inertial Taylor,0.92,0.25,1.6205994062500004
+2019-08,2020Q3,5,short_horizon,Short-calibrated inertial Taylor,0.92,0.25,1.8739949687500002
+2019-08,2020Q4,6,pooled_medium,Pooled medium-horizon inertial Taylor,0.91,0.25,1.7750094953125004
+2019-08,2020Q4,6,short_horizon,Short-calibrated inertial Taylor,0.91,0.25,2.0128957234375
+2019-08,2021Q1,7,pooled_medium,Pooled medium-horizon inertial Taylor,0.91,0.25,1.9212580710156253
+2019-08,2021Q1,7,short_horizon,Short-calibrated inertial Taylor,0.91,0.25,2.1459613649218747
+2019-08,2021Q2,8,pooled_medium,Pooled medium-horizon inertial Taylor,0.95,0.25,2.045569360363282
+2019-08,2021Q2,8,short_horizon,Short-calibrated inertial Taylor,0.95,0.25,2.2590671601835934
+2019-08,2021Q3,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.03,0.25,2.17373395630879
+2019-08,2021Q3,9,short_horizon,Short-calibrated inertial Taylor,1.03,0.25,2.3552070861560543
+2019-08,2021Q4,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.15,0.5896739130434783,2.2976738628624713
+2019-08,2021Q4,10,short_horizon,Short-calibrated inertial Taylor,1.15,0.5896739130434783,2.4519260232326463
+2019-08,2022Q1,11,pooled_medium,Pooled medium-horizon inertial Taylor,1.3,0.8527777777777777,2.3805227834331006
+2019-08,2022Q1,11,short_horizon,Short-calibrated inertial Taylor,1.3,0.8527777777777777,2.5341371197477494
+2019-08,2022Q2,12,pooled_medium,Pooled medium-horizon inertial Taylor,1.45,1.637362637362637,2.4659443659181357
+2019-08,2022Q2,12,short_horizon,Short-calibrated inertial Taylor,1.45,1.637362637362637,2.6190165517855872
+2019-08,2022Q3,13,pooled_medium,Pooled medium-horizon inertial Taylor,1.59,2.6793478260869565,2.5235527110304155
+2019-08,2022Q3,13,short_horizon,Short-calibrated inertial Taylor,1.59,2.6793478260869565,2.6761640690177493
+2019-11,2019Q4,1,pooled_medium,Pooled medium-horizon inertial Taylor,0.97,1.0,1.195
+2019-11,2019Q4,1,short_horizon,Short-calibrated inertial Taylor,0.97,1.0,1.24
+2019-11,2020Q1,2,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.8681318681318682,1.43575
+2019-11,2020Q1,2,short_horizon,Short-calibrated inertial Taylor,0.9,0.8681318681318682,1.5190000000000001
+2019-11,2020Q2,3,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.25,1.5953875
+2019-11,2020Q2,3,short_horizon,Short-calibrated inertial Taylor,0.9,0.25,1.71115
+2019-11,2020Q3,4,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.25,1.7460793749999999
+2019-11,2020Q3,4,short_horizon,Short-calibrated inertial Taylor,0.9,0.25,1.8894775
+2019-11,2020Q4,5,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.25,1.87416746875
+2019-11,2020Q4,5,short_horizon,Short-calibrated inertial Taylor,0.9,0.25,2.0410558749999996
+2019-11,2021Q1,6,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.25,1.9530423484375001
+2019-11,2021Q1,6,short_horizon,Short-calibrated inertial Taylor,0.9,0.25,2.13989749375
+2019-11,2021Q2,7,pooled_medium,Pooled medium-horizon inertial Taylor,0.94,0.25,2.0725859961718753
+2019-11,2021Q2,7,short_horizon,Short-calibrated inertial Taylor,0.94,0.25,2.2539128696875
+2019-11,2021Q3,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.03,0.25,2.1741980967460943
+2019-11,2021Q3,8,short_horizon,Short-calibrated inertial Taylor,1.03,0.25,2.350825939234375
+2019-11,2021Q4,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.15,0.5896739130434783,2.27556838223418
+2019-11,2021Q4,9,short_horizon,Short-calibrated inertial Taylor,1.15,0.5896739130434783,2.448202048349219
+2019-11,2022Q1,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.29,0.8527777777777777,2.376733124899053
+2019-11,2022Q1,10,short_horizon,Short-calibrated inertial Taylor,1.29,0.8527777777777777,2.545971741096836
+2019-11,2022Q2,11,pooled_medium,Pooled medium-horizon inertial Taylor,1.43,1.637362637362637,2.4627231561641953
+2019-11,2022Q2,11,short_horizon,Short-calibrated inertial Taylor,1.43,1.637362637362637,2.6290759799323107
+2019-11,2022Q3,12,pooled_medium,Pooled medium-horizon inertial Taylor,1.56,2.6793478260869565,2.505814682739566
+2019-11,2022Q3,12,short_horizon,Short-calibrated inertial Taylor,1.56,2.6793478260869565,2.669714582942464
+2019-11,2022Q4,13,pooled_medium,Pooled medium-horizon inertial Taylor,1.63,3.796195652173913,2.5574424803286315
+2019-11,2022Q4,13,short_horizon,Short-calibrated inertial Taylor,1.63,3.796195652173913,2.7192573955010944
+2020-02,2020Q1,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.0,0.8681318681318682,1.3075
+2020-02,2020Q1,1,short_horizon,Short-calibrated inertial Taylor,1.0,0.8681318681318682,1.33
+2020-02,2020Q2,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.01,0.25,1.5388750000000002
+2020-02,2020Q2,2,short_horizon,Short-calibrated inertial Taylor,1.01,0.25,1.5805000000000002
+2020-02,2020Q3,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.01,0.25,1.7205437500000003
+2020-02,2020Q3,3,short_horizon,Short-calibrated inertial Taylor,1.01,0.25,1.7784250000000001
+2020-02,2020Q4,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.0,0.25,1.8599621875000003
+2020-02,2020Q4,4,short_horizon,Short-calibrated inertial Taylor,1.0,0.25,1.9316612500000003
+2020-02,2021Q1,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.03,0.25,1.9634678593750006
+2020-02,2021Q1,5,short_horizon,Short-calibrated inertial Taylor,1.03,0.25,2.0469120625000006
+2020-02,2021Q2,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.1,0.25,2.1039476804687505
+2020-02,2021Q2,6,short_horizon,Short-calibrated inertial Taylor,1.1,0.25,2.174875253125
+2020-02,2021Q3,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.2,0.25,2.2383555283984378
+2020-02,2021Q3,7,short_horizon,Short-calibrated inertial Taylor,1.2,0.25,2.2986439651562502
+2020-02,2021Q4,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.33,0.5896739130434783,2.3526021991386723
+2020-02,2021Q4,8,short_horizon,Short-calibrated inertial Taylor,1.33,0.5896739130434783,2.4038473703828127
+2020-02,2022Q1,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.47,0.8527777777777777,2.442211869267872
+2020-02,2022Q1,9,short_horizon,Short-calibrated inertial Taylor,1.47,0.8527777777777777,2.5082702648253905
+2020-02,2022Q2,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.59,1.637362637362637,2.5183800888776915
+2020-02,2022Q2,10,short_horizon,Short-calibrated inertial Taylor,1.59,1.637362637362637,2.5970297251015824
+2020-02,2022Q3,11,pooled_medium,Pooled medium-horizon inertial Taylor,1.71,2.6793478260869565,2.568123075546038
+2020-02,2022Q3,11,short_horizon,Short-calibrated inertial Taylor,1.71,2.6793478260869565,2.6574752663363452
+2020-02,2022Q4,12,pooled_medium,Pooled medium-horizon inertial Taylor,1.79,3.796195652173913,2.6104046142141324
+2020-02,2022Q4,12,short_horizon,Short-calibrated inertial Taylor,1.79,3.796195652173913,2.7088539763858934
+2020-02,2023Q1,13,pooled_medium,Pooled medium-horizon inertial Taylor,1.89,4.461111111111111,2.6238439220820124
+2020-02,2023Q1,13,short_horizon,Short-calibrated inertial Taylor,1.89,4.461111111111111,2.7525258799280095
+2021-05,2021Q2,1,pooled_medium,Pooled medium-horizon inertial Taylor,0.25,0.25,0.595
+2021-05,2021Q2,1,short_horizon,Short-calibrated inertial Taylor,0.25,0.25,0.7525000000000002
+2021-05,2021Q3,2,pooled_medium,Pooled medium-horizon inertial Taylor,0.25,0.25,0.8732499999999999
+2021-05,2021Q3,2,short_horizon,Short-calibrated inertial Taylor,0.25,0.25,1.1646250000000002
+2021-05,2021Q4,3,pooled_medium,Pooled medium-horizon inertial Taylor,0.25,0.5896739130434783,1.0647624999999998
+2021-05,2021Q4,3,short_horizon,Short-calibrated inertial Taylor,0.25,0.5896739130434783,1.4699312500000001
+2021-05,2022Q1,4,pooled_medium,Pooled medium-horizon inertial Taylor,0.25,0.8527777777777777,1.1525481249999998
+2021-05,2022Q1,4,short_horizon,Short-calibrated inertial Taylor,0.25,0.8527777777777777,1.6544415625000002
+2021-05,2022Q2,5,pooled_medium,Pooled medium-horizon inertial Taylor,0.31,1.637362637362637,1.21966590625
+2021-05,2022Q2,5,short_horizon,Short-calibrated inertial Taylor,0.31,1.637362637362637,1.7812753281250002
+2021-05,2022Q3,6,pooled_medium,Pooled medium-horizon inertial Taylor,0.49,2.6793478260869565,1.2917160203125
+2021-05,2022Q3,6,short_horizon,Short-calibrated inertial Taylor,0.49,2.6793478260869565,1.9040840289062502
+2021-05,2022Q4,7,pooled_medium,Pooled medium-horizon inertial Taylor,0.67,3.796195652173913,1.3829586172656252
+2021-05,2022Q4,7,short_horizon,Short-calibrated inertial Taylor,0.67,3.796195652173913,2.0384714245703126
+2021-05,2023Q1,8,pooled_medium,Pooled medium-horizon inertial Taylor,0.85,4.461111111111111,1.4980148246757814
+2021-05,2023Q1,8,short_horizon,Short-calibrated inertial Taylor,0.85,4.461111111111111,2.1677007108847657
+2021-05,2023Q2,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.04,5.332417582417582,1.6108126009744144
+2021-05,2023Q2,9,short_horizon,Short-calibrated inertial Taylor,1.04,5.332417582417582,2.2925456042520507
+2021-05,2023Q3,10,pooled_medium,Pooled medium-horizon inertial Taylor,1.32,5.5,1.7441907108282522
+2021-05,2023Q3,10,short_horizon,Short-calibrated inertial Taylor,1.32,5.5,2.413663763614243
+2021-05,2023Q4,11,pooled_medium,Pooled medium-horizon inertial Taylor,1.49,5.5,1.8725621042040141
+2021-05,2023Q4,11,short_horizon,Short-calibrated inertial Taylor,1.49,5.5,2.5316141990721066
+2021-05,2024Q1,12,pooled_medium,Pooled medium-horizon inertial Taylor,1.64,5.5,1.9816777885734118
+2021-05,2024Q1,12,short_horizon,Short-calibrated inertial Taylor,1.64,5.5,2.6318720692112905
+2021-05,2024Q2,13,pooled_medium,Pooled medium-horizon inertial Taylor,1.78,5.5,2.0969261202874003
+2021-05,2024Q2,13,short_horizon,Short-calibrated inertial Taylor,1.78,5.5,2.717091258829597
+2021-08,2021Q3,1,pooled_medium,Pooled medium-horizon inertial Taylor,0.25,0.25,1.0
+2021-08,2021Q3,1,short_horizon,Short-calibrated inertial Taylor,0.25,0.25,0.9775
+2021-08,2021Q4,2,pooled_medium,Pooled medium-horizon inertial Taylor,0.59,0.5896739130434783,1.6375000000000002
+2021-08,2021Q4,2,short_horizon,Short-calibrated inertial Taylor,0.59,0.5896739130434783,1.595875
+2021-08,2022Q1,3,pooled_medium,Pooled medium-horizon inertial Taylor,0.86,0.8527777777777777,2.1193750000000002
+2021-08,2022Q1,3,short_horizon,Short-calibrated inertial Taylor,0.86,0.8527777777777777,2.06149375
+2021-08,2022Q2,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.15,1.637362637362637,2.40896875
+2021-08,2022Q2,4,short_horizon,Short-calibrated inertial Taylor,1.15,1.637362637362637,2.3372696875
+2021-08,2022Q3,5,pooled_medium,Pooled medium-horizon inertial Taylor,1.38,2.6793478260869565,2.5726234375
+2021-08,2022Q3,5,short_horizon,Short-calibrated inertial Taylor,1.38,2.6793478260869565,2.466679234375
+2021-08,2022Q4,6,pooled_medium,Pooled medium-horizon inertial Taylor,1.62,3.796195652173913,2.6892299218750004
+2021-08,2022Q4,6,short_horizon,Short-calibrated inertial Taylor,1.62,3.796195652173913,2.57667734921875
+2021-08,2023Q1,7,pooled_medium,Pooled medium-horizon inertial Taylor,1.77,4.461111111111111,2.7883454335937508
+2021-08,2023Q1,7,short_horizon,Short-calibrated inertial Taylor,1.77,4.461111111111111,2.6701757468359375
+2021-08,2023Q2,8,pooled_medium,Pooled medium-horizon inertial Taylor,1.86,5.332417582417582,2.8725936185546885
+2021-08,2023Q2,8,short_horizon,Short-calibrated inertial Taylor,1.86,5.332417582417582,2.7496493848105468
+2021-08,2023Q3,9,pooled_medium,Pooled medium-horizon inertial Taylor,1.96,5.5,2.906704575771485
+2021-08,2023Q3,9,short_horizon,Short-calibrated inertial Taylor,1.96,5.5,2.8022019770889646
+2021-08,2023Q4,10,pooled_medium,Pooled medium-horizon inertial Taylor,2.01,5.5,2.9356988894057627
+2021-08,2023Q4,10,short_horizon,Short-calibrated inertial Taylor,2.01,5.5,2.84687168052562
+2021-08,2024Q1,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.05,5.5,2.9378440559948986
+2021-08,2024Q1,11,short_horizon,Short-calibrated inertial Taylor,2.05,5.5,2.884840928446777
+2021-08,2024Q2,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.11,5.5,2.924667447595664
+2021-08,2024Q2,12,short_horizon,Short-calibrated inertial Taylor,2.11,5.5,2.9021147891797603
+2021-08,2024Q3,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.14,5.369565217391305,2.8909673304563146
+2021-08,2024Q3,13,short_horizon,Short-calibrated inertial Taylor,2.14,5.369565217391305,2.9167975708027964
+2021-11,2021Q4,1,pooled_medium,Pooled medium-horizon inertial Taylor,0.59,0.5896739130434783,1.8225000000000002
+2021-11,2021Q4,1,short_horizon,Short-calibrated inertial Taylor,0.59,0.5896739130434783,1.6425
+2021-11,2022Q1,2,pooled_medium,Pooled medium-horizon inertial Taylor,0.94,0.8527777777777777,2.711625
+2021-11,2022Q1,2,short_horizon,Short-calibrated inertial Taylor,0.94,0.8527777777777777,2.4011250000000004
+2021-11,2022Q2,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.51,1.637362637362637,3.3698812500000006
+2021-11,2022Q2,3,short_horizon,Short-calibrated inertial Taylor,1.51,1.637362637362637,2.9709562500000004
+2021-11,2022Q3,4,pooled_medium,Pooled medium-horizon inertial Taylor,1.86,2.6793478260869565,3.7268990625000007
+2021-11,2022Q3,4,short_horizon,Short-calibrated inertial Taylor,1.86,2.6793478260869565,3.2753128125
+2021-11,2022Q4,5,pooled_medium,Pooled medium-horizon inertial Taylor,2.14,3.796195652173913,3.9253642031250005
+2021-11,2022Q4,5,short_horizon,Short-calibrated inertial Taylor,2.14,3.796195652173913,3.429015890625
+2021-11,2023Q1,6,pooled_medium,Pooled medium-horizon inertial Taylor,2.3,4.461111111111111,4.0115595726562505
+2021-11,2023Q1,6,short_horizon,Short-calibrated inertial Taylor,2.3,4.461111111111111,3.49966350703125
+2021-11,2023Q2,7,pooled_medium,Pooled medium-horizon inertial Taylor,2.4,5.332417582417582,4.002325636757813
+2021-11,2023Q2,7,short_horizon,Short-calibrated inertial Taylor,2.4,5.332417582417582,3.499713980976562
+2021-11,2023Q3,8,pooled_medium,Pooled medium-horizon inertial Taylor,2.51,5.5,3.941976791244141
+2021-11,2023Q3,8,short_horizon,Short-calibrated inertial Taylor,2.51,5.5,3.469756883830078
+2021-11,2023Q4,9,pooled_medium,Pooled medium-horizon inertial Taylor,2.56,5.5,3.83818027255752
+2021-11,2023Q4,9,short_horizon,Short-calibrated inertial Taylor,2.56,5.5,3.4142933512555658
+2021-11,2024Q1,10,pooled_medium,Pooled medium-horizon inertial Taylor,2.6,5.5,3.749953231673892
+2021-11,2024Q1,10,short_horizon,Short-calibrated inertial Taylor,2.6,5.5,3.3671493485672306
+2021-11,2024Q2,11,pooled_medium,Pooled medium-horizon inertial Taylor,2.62,5.5,3.652460246922808
+2021-11,2024Q2,11,short_horizon,Short-calibrated inertial Taylor,2.62,5.5,3.327076946282146
+2021-11,2024Q3,12,pooled_medium,Pooled medium-horizon inertial Taylor,2.61,5.369565217391305,3.532091209884387
+2021-11,2024Q3,12,short_horizon,Short-calibrated inertial Taylor,2.61,5.369565217391305,3.278015404339824
+2021-11,2024Q4,13,pooled_medium,Pooled medium-horizon inertial Taylor,2.61,4.603260869565218,3.429777528401729
+2021-11,2024Q4,13,short_horizon,Short-calibrated inertial Taylor,2.61,4.603260869565218,3.2363130936888505
+2022-02,2022Q1,1,pooled_medium,Pooled medium-horizon inertial Taylor,0.9,0.8527777777777777,2.17
+2022-02,2022Q1,1,short_horizon,Short-calibrated inertial Taylor,0.9,0.8527777777777777,1.9900000000000002
+2022-02,2022Q2,2,pooled_medium,Pooled medium-horizon inertial Taylor,1.49,1.637362637362637,3.1195
+2022-02,2022Q2,2,short_horizon,Short-calibrated inertial Taylor,1.49,1.637362637362637,2.7865
+2022-02,2022Q3,3,pooled_medium,Pooled medium-horizon inertial Taylor,1.89,2.6793478260869565,3.7090750000000003
+2022-02,2022Q3,3,short_horizon,Short-calibrated inertial Taylor,1.89,2.6793478260869565,3.2685250000000003
+2022-02,2022Q4,4,pooled_medium,Pooled medium-horizon inertial Taylor,2.22,3.796195652173913,4.030213750000001
+2022-02,2022Q4,4,short_horizon,Short-calibrated inertial Taylor,2.22,3.796195652173913,3.54324625
+2022-02,2023Q1,5,pooled_medium,Pooled medium-horizon inertial Taylor,2.57,4.461111111111111,4.123181687500001
+2022-02,2023Q1,5,short_horizon,Short-calibrated inertial Taylor,2.57,4.461111111111111,3.6417593125000005
+2022-02,2023Q2,6,pooled_medium,Pooled medium-horizon inertial Taylor,2.84,5.332417582417582,4.089704434375001
+2022-02,2023Q2,6,short_horizon,Short-calibrated inertial Taylor,2.84,5.332417582417582,3.6354954156250003
+2022-02,2023Q3,7,pooled_medium,Pooled medium-horizon inertial Taylor,3.1,5.5,4.023748769218751
+2022-02,2023Q3,7,short_horizon,Short-calibrated inertial Taylor,3.1,5.5,3.6151711032812504
+2022-02,2023Q4,8,pooled_medium,Pooled medium-horizon inertial Taylor,3.26,5.5,3.9526864538359385
+2022-02,2023Q4,8,short_horizon,Short-calibrated inertial Taylor,3.26,5.5,3.5828954377890625
+2022-02,2024Q1,9,pooled_medium,Pooled medium-horizon inertial Taylor,3.33,5.5,3.8697834857605473
+2022-02,2024Q1,9,short_horizon,Short-calibrated inertial Taylor,3.33,5.5,3.555461122120703
+2022-02,2024Q2,10,pooled_medium,Pooled medium-horizon inertial Taylor,3.34,5.5,3.761815962896465
+2022-02,2024Q2,10,short_horizon,Short-calibrated inertial Taylor,3.34,5.5,3.517141953802598
+2022-02,2024Q3,11,pooled_medium,Pooled medium-horizon inertial Taylor,3.35,5.369565217391305,3.6550435684619953
+2022-02,2024Q3,11,short_horizon,Short-calibrated inertial Taylor,3.35,5.369565217391305,3.469570660732208
+2022-02,2024Q4,12,pooled_medium,Pooled medium-horizon inertial Taylor,3.35,4.603260869565218,3.526787033192696
+2022-02,2024Q4,12,short_horizon,Short-calibrated inertial Taylor,3.35,4.603260869565218,3.4141350616223765
+2022-02,2025Q1,13,pooled_medium,Pooled medium-horizon inertial Taylor,3.35,4.022222222222222,3.380268978213792
+2022-02,2025Q1,13,short_horizon,Short-calibrated inertial Taylor,3.35,4.022222222222222,3.35201480237902
+2022-05,2022Q2,1,pooled_medium,Pooled medium-horizon inertial Taylor,1.64,1.637362637362637,3.1025
+2022-05,2022Q2,1,short_horizon,Short-calibrated inertial Taylor,1.64,1.637362637362637,2.9000000000000004
+2022-05,2022Q3,2,pooled_medium,Pooled medium-horizon inertial Taylor,2.68,2.6793478260869565,3.8971250000000004
+2022-05,2022Q3,2,short_horizon,Short-calibrated inertial Taylor,2.68,2.6793478260869565,3.545000000000001
+2022-05,2022Q4,3,pooled_medium,Pooled medium-horizon inertial Taylor,3.41,3.796195652173913,4.4000562500000004
+2022-05,2022Q4,3,short_horizon,Short-calibrated inertial Taylor,3.41,3.796195652173913,3.9882500000000007
+2022-05,2023Q1,4,pooled_medium,Pooled medium-horizon inertial Taylor,3.74,4.461111111111111,4.595047812500001
+2022-05,2023Q1,4,short_horizon,Short-calibrated inertial Taylor,3.74,4.461111111111111,4.200012500000001
+2022-05,2023Q2,5,pooled_medium,Pooled medium-horizon inertial Taylor,3.88,5.332417582417582,4.5807906406250005
+2022-05,2023Q2,5,short_horizon,Short-calibrated inertial Taylor,3.88,5.332417582417582,4.245010625000001
+2022-05,2023Q3,6,pooled_medium,Pooled medium-horizon inertial Taylor,3.95,5.5,4.471172044531251
+2022-05,2023Q3,6,short_horizon,Short-calibrated inertial Taylor,3.95,5.5,4.208259031250001
+2022-05,2023Q4,7,pooled_medium,Pooled medium-horizon inertial Taylor,3.95,5.5,4.272996237851563
+2022-05,2023Q4,7,short_horizon,Short-calibrated inertial Taylor,3.95,5.5,4.117020176562501
+2022-05,2024Q1,8,pooled_medium,Pooled medium-horizon inertial Taylor,3.95,5.5,4.067046802173828
+2022-05,2024Q1,8,short_horizon,Short-calibrated inertial Taylor,3.95,5.5,4.0244671500781255
+2022-05,2024Q2,9,pooled_medium,Pooled medium-horizon inertial Taylor,3.89,5.5,3.8619897818477535
+2022-05,2024Q2,9,short_horizon,Short-calibrated inertial Taylor,3.89,5.5,3.9157970775664066
+2022-05,2024Q3,10,pooled_medium,Pooled medium-horizon inertial Taylor,3.83,5.369565217391305,3.6501913145705904
+2022-05,2024Q3,10,short_horizon,Short-calibrated inertial Taylor,3.83,5.369565217391305,3.8084275159314456
+2022-05,2024Q4,11,pooled_medium,Pooled medium-horizon inertial Taylor,3.74,4.603260869565218,3.432662617385002
+2022-05,2024Q4,11,short_horizon,Short-calibrated inertial Taylor,3.74,4.603260869565218,3.702163388541729
+2022-05,2025Q1,12,pooled_medium,Pooled medium-horizon inertial Taylor,3.64,4.022222222222222,3.2102632247772513
+2022-05,2025Q1,12,short_horizon,Short-calibrated inertial Taylor,3.64,4.022222222222222,3.59683888026047
+2022-05,2025Q2,13,pooled_medium,Pooled medium-horizon inertial Taylor,3.51,3.4285714285714284,2.9837237410606634
+2022-05,2025Q2,13,short_horizon,Short-calibrated inertial Taylor,3.51,3.4285714285714284,3.4923130482213995
+2022-08,2022Q3,1,pooled_medium,Pooled medium-horizon inertial Taylor,2.68,2.6793478260869565,3.8175
+2022-08,2022Q3,1,short_horizon,Short-calibrated inertial Taylor,2.68,2.6793478260869565,3.66
+2022-08,2022Q4,2,pooled_medium,Pooled medium-horizon inertial Taylor,3.69,3.796195652173913,4.377375
+2022-08,2022Q4,2,short_horizon,Short-calibrated inertial Taylor,3.69,3.796195652173913,4.131
+2022-08,2023Q1,3,pooled_medium,Pooled medium-horizon inertial Taylor,4.03,4.461111111111111,4.71076875
+2022-08,2023Q1,3,short_horizon,Short-calibrated inertial Taylor,4.03,4.461111111111111,4.4563500000000005
+2022-08,2023Q2,4,pooled_medium,Pooled medium-horizon inertial Taylor,4.1,5.332417582417582,4.8066534375
+2022-08,2023Q2,4,short_horizon,Short-calibrated inertial Taylor,4.1,5.332417582417582,4.612897500000001
+2022-08,2023Q3,5,pooled_medium,Pooled medium-horizon inertial Taylor,4.1,5.5,4.760655421875
+2022-08,2023Q3,5,short_horizon,Short-calibrated inertial Taylor,4.1,5.5,4.685962875
+2022-08,2023Q4,6,pooled_medium,Pooled medium-horizon inertial Taylor,4.1,5.5,4.65405710859375
+2022-08,2023Q4,6,short_horizon,Short-calibrated inertial Taylor,4.1,5.5,4.70306844375
+2022-08,2024Q1,7,pooled_medium,Pooled medium-horizon inertial Taylor,4.09,5.5,4.435948542304687
+2022-08,2024Q1,7,short_horizon,Short-calibrated inertial Taylor,4.09,5.5,4.6126081771875
+2022-08,2024Q2,8,pooled_medium,Pooled medium-horizon inertial Taylor,4.07,5.5,4.153056260958984
+2022-08,2024Q2,8,short_horizon,Short-calibrated inertial Taylor,4.07,5.5,4.460716950609375
+2022-08,2024Q3,9,pooled_medium,Pooled medium-horizon inertial Taylor,4.02,5.369565217391305,3.860097821815136
+2022-08,2024Q3,9,short_horizon,Short-calibrated inertial Taylor,4.02,5.369565217391305,4.301609408017969
+2022-08,2024Q4,10,pooled_medium,Pooled medium-horizon inertial Taylor,3.94,4.603260869565218,3.5585831485428656
+2022-08,2024Q4,10,short_horizon,Short-calibrated inertial Taylor,3.94,4.603260869565218,4.136367996815274
+2022-08,2025Q1,11,pooled_medium,Pooled medium-horizon inertial Taylor,3.84,4.022222222222222,3.249795676261436
+2022-08,2025Q1,11,short_horizon,Short-calibrated inertial Taylor,3.84,4.022222222222222,3.9659127972929826
+2022-08,2025Q2,12,pooled_medium,Pooled medium-horizon inertial Taylor,3.72,3.4285714285714284,2.9723263248222205
+2022-08,2025Q2,12,short_horizon,Short-calibrated inertial Taylor,3.72,3.4285714285714284,3.806025877699035
+2022-08,2025Q3,13,pooled_medium,Pooled medium-horizon inertial Taylor,3.6,3.135869565217391,2.7364773760988874
+2022-08,2025Q3,13,short_horizon,Short-calibrated inertial Taylor,3.6,3.135869565217391,3.67012199604418
+2022-11,2022Q4,1,pooled_medium,Pooled medium-horizon inertial Taylor,3.8,3.796195652173913,5.0675
+2022-11,2022Q4,1,short_horizon,Short-calibrated inertial Taylor,3.8,3.796195652173913,4.8875
+2022-11,2023Q1,2,pooled_medium,Pooled medium-horizon inertial Taylor,4.57,4.461111111111111,5.672375
+2022-11,2023Q1,2,short_horizon,Short-calibrated inertial Taylor,4.57,4.461111111111111,5.429375
+2022-11,2023Q2,3,pooled_medium,Pooled medium-horizon inertial Taylor,5.41,5.332417582417582,6.0290187500000005
+2022-11,2023Q2,3,short_horizon,Short-calibrated inertial Taylor,5.41,5.332417582417582,5.799968750000001
+2022-11,2023Q3,4,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,6.0846659375000005
+2022-11,2023Q3,4,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.9799734375
+2022-11,2023Q4,5,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.891966046875
+2022-11,2023Q4,5,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.982977421875
+2022-11,2024Q1,6,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.50317113984375
+2022-11,2024Q1,6,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.805530808593749
+2022-11,2024Q2,7,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.030195468867188
+2022-11,2024Q2,7,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.579701187304687
+2022-11,2024Q3,8,pooled_medium,Pooled medium-horizon inertial Taylor,5.44,5.369565217391305,4.545666148537109
+2022-11,2024Q3,8,short_horizon,Short-calibrated inertial Taylor,5.44,5.369565217391305,5.327746009208984
+2022-11,2024Q4,9,pooled_medium,Pooled medium-horizon inertial Taylor,5.32,4.603260869565218,4.043816226256542
+2022-11,2024Q4,9,short_horizon,Short-calibrated inertial Taylor,5.32,4.603260869565218,5.068584107827636
+2022-11,2025Q1,10,pooled_medium,Pooled medium-horizon inertial Taylor,5.14,4.022222222222222,3.5647437923180605
+2022-11,2025Q1,10,short_horizon,Short-calibrated inertial Taylor,5.14,4.022222222222222,4.8182964916534905
+2022-11,2025Q2,11,pooled_medium,Pooled medium-horizon inertial Taylor,4.91,3.4285714285714284,3.142532223470351
+2022-11,2025Q2,11,short_horizon,Short-calibrated inertial Taylor,4.91,3.4285714285714284,4.590552017905467
+2022-11,2025Q3,12,pooled_medium,Pooled medium-horizon inertial Taylor,4.65,3.135869565217391,2.7386523899497983
+2022-11,2025Q3,12,short_horizon,Short-calibrated inertial Taylor,4.65,3.135869565217391,4.351969215219647
+2022-11,2025Q4,13,pooled_medium,Pooled medium-horizon inertial Taylor,4.35,2.440217391304348,2.417854531457329
+2022-11,2025Q4,13,short_horizon,Short-calibrated inertial Taylor,4.35,2.440217391304348,4.149173832936699
+2023-02,2023Q1,1,pooled_medium,Pooled medium-horizon inertial Taylor,4.46,4.461111111111111,5.395
+2023-02,2023Q1,1,short_horizon,Short-calibrated inertial Taylor,4.46,4.461111111111111,5.2825
+2023-02,2023Q2,2,pooled_medium,Pooled medium-horizon inertial Taylor,5.14,5.332417582417582,5.77075
+2023-02,2023Q2,2,short_horizon,Short-calibrated inertial Taylor,5.14,5.332417582417582,5.630125
+2023-02,2023Q3,3,pooled_medium,Pooled medium-horizon inertial Taylor,5.43,5.5,5.9176375
+2023-02,2023Q3,3,short_horizon,Short-calibrated inertial Taylor,5.43,5.5,5.86560625
+2023-02,2023Q4,4,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.794991874999999
+2023-02,2023Q4,4,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.9307653125
+2023-02,2024Q1,5,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.458243093749999
+2023-02,2024Q1,5,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.821150515625
+2023-02,2024Q2,6,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.037006629687499
+2023-02,2024Q2,6,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.63797793828125
+2023-02,2024Q3,7,pooled_medium,Pooled medium-horizon inertial Taylor,5.44,5.369565217391305,4.498955635234375
+2023-02,2024Q3,7,short_horizon,Short-calibrated inertial Taylor,5.44,5.369565217391305,5.347281247539064
+2023-02,2024Q4,8,pooled_medium,Pooled medium-horizon inertial Taylor,5.32,4.603260869565218,3.9741122899492183
+2023-02,2024Q4,8,short_horizon,Short-calibrated inertial Taylor,5.32,4.603260869565218,5.055189060408204
+2023-02,2025Q1,9,pooled_medium,Pooled medium-horizon inertial Taylor,5.14,4.022222222222222,3.490495446456835
+2023-02,2025Q1,9,short_horizon,Short-calibrated inertial Taylor,5.14,4.022222222222222,4.791910701346974
+2023-02,2025Q2,10,pooled_medium,Pooled medium-horizon inertial Taylor,4.91,3.4285714285714284,3.04942112948831
+2023-02,2025Q2,10,short_horizon,Short-calibrated inertial Taylor,4.91,3.4285714285714284,4.538124096144927
+2023-02,2025Q3,11,pooled_medium,Pooled medium-horizon inertial Taylor,4.65,3.135869565217391,2.6970079600650636
+2023-02,2025Q3,11,short_horizon,Short-calibrated inertial Taylor,4.65,3.135869565217391,4.322405481723188
+2023-02,2025Q4,12,pooled_medium,Pooled medium-horizon inertial Taylor,4.35,2.440217391304348,2.3824567660553044
+2023-02,2025Q4,12,short_horizon,Short-calibrated inertial Taylor,4.35,2.440217391304348,4.12404465946471
+2023-02,2026Q1,13,pooled_medium,Pooled medium-horizon inertial Taylor,4.05,2.25,2.1375882511470086
+2023-02,2026Q1,13,short_horizon,Short-calibrated inertial Taylor,4.05,2.25,3.9554379605450034
+2023-05,2023Q2,1,pooled_medium,Pooled medium-horizon inertial Taylor,5.32,5.332417582417582,5.8525
+2023-05,2023Q2,1,short_horizon,Short-calibrated inertial Taylor,5.32,5.332417582417582,5.74
+2023-05,2023Q3,2,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.957125
+2023-05,2023Q3,2,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.884
+2023-05,2023Q4,3,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.8135562499999995
+2023-05,2023Q4,3,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.8864
+2023-05,2024Q1,4,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.5340228125
+2023-05,2024Q1,4,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.79844
+2023-05,2024Q2,5,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.161419390625
+2023-05,2024Q2,5,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.633674
+2023-05,2024Q3,6,pooled_medium,Pooled medium-horizon inertial Taylor,5.43,5.369565217391305,4.649706482031251
+2023-05,2024Q3,6,short_horizon,Short-calibrated inertial Taylor,5.43,5.369565217391305,5.3436229
+2023-05,2024Q4,7,pooled_medium,Pooled medium-horizon inertial Taylor,5.3,4.603260869565218,4.162250509726563
+2023-05,2024Q4,7,short_horizon,Short-calibrated inertial Taylor,5.3,4.603260869565218,5.067079465
+2023-05,2025Q1,8,pooled_medium,Pooled medium-horizon inertial Taylor,5.09,4.022222222222222,3.7179129332675784
+2023-05,2025Q1,8,short_horizon,Short-calibrated inertial Taylor,5.09,4.022222222222222,4.80201754525
+2023-05,2025Q2,9,pooled_medium,Pooled medium-horizon inertial Taylor,4.79,3.4285714285714284,3.3252259932774417
+2023-05,2025Q2,9,short_horizon,Short-calibrated inertial Taylor,4.79,3.4285714285714284,4.561714913462501
+2023-05,2025Q3,10,pooled_medium,Pooled medium-horizon inertial Taylor,4.46,3.135869565217391,2.9614420942858253
+2023-05,2025Q3,10,short_horizon,Short-calibrated inertial Taylor,4.46,3.135869565217391,4.327457676443125
+2023-05,2025Q4,11,pooled_medium,Pooled medium-horizon inertial Taylor,4.09,2.440217391304348,2.6747257801429516
+2023-05,2025Q4,11,short_horizon,Short-calibrated inertial Taylor,4.09,2.440217391304348,4.128339024976657
+2023-05,2026Q1,12,pooled_medium,Pooled medium-horizon inertial Taylor,3.71,2.25,2.453516913121509
+2023-05,2026Q1,12,short_horizon,Short-calibrated inertial Taylor,3.71,2.25,3.9590881712301584
+2023-08,2023Q3,1,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,5.5,5.77
+2023-08,2023Q3,1,short_horizon,Short-calibrated inertial Taylor,5.5,5.5,5.725
+2023-08,2023Q4,2,pooled_medium,Pooled medium-horizon inertial Taylor,5.54,5.5,5.7444999999999995
+2023-08,2023Q4,2,short_horizon,Short-calibrated inertial Taylor,5.54,5.5,5.796250000000001
+2023-08,2024Q1,3,pooled_medium,Pooled medium-horizon inertial Taylor,5.58,5.5,5.527825
+2023-08,2024Q1,3,short_horizon,Short-calibrated inertial Taylor,5.58,5.5,5.751812500000001
+2023-08,2024Q2,4,pooled_medium,Pooled medium-horizon inertial Taylor,5.59,5.5,5.18615125
+2023-08,2024Q2,4,short_horizon,Short-calibrated inertial Taylor,5.59,5.5,5.624040625000001
+2023-08,2024Q3,5,pooled_medium,Pooled medium-horizon inertial Taylor,5.57,5.369565217391305,4.6932285625
+2023-08,2024Q3,5,short_horizon,Short-calibrated inertial Taylor,5.57,5.369565217391305,5.3354345312500016
+2023-08,2024Q4,6,pooled_medium,Pooled medium-horizon inertial Taylor,5.5,4.603260869565218,4.206744278125
+2023-08,2024Q4,6,short_horizon,Short-calibrated inertial Taylor,5.5,4.603260869565218,5.045119351562501
+2023-08,2025Q1,7,pooled_medium,Pooled medium-horizon inertial Taylor,5.36,4.022222222222222,3.77823263640625
+2023-08,2025Q1,7,short_horizon,Short-calibrated inertial Taylor,5.36,4.022222222222222,4.7833514488281255
+2023-08,2025Q2,8,pooled_medium,Pooled medium-horizon inertial Taylor,5.12,3.4285714285714284,3.3989977409453123
+2023-08,2025Q2,8,short_horizon,Short-calibrated inertial Taylor,5.12,3.4285714285714284,4.545848731503907
+2023-08,2025Q3,9,pooled_medium,Pooled medium-horizon inertial Taylor,4.84,3.135869565217391,3.0691480798035156
+2023-08,2025Q3,9,short_horizon,Short-calibrated inertial Taylor,4.84,3.135869565217391,4.31397142177832
+2023-08,2025Q4,10,pooled_medium,Pooled medium-horizon inertial Taylor,4.51,2.440217391304348,2.8112758678329883
+2023-08,2025Q4,10,short_horizon,Short-calibrated inertial Taylor,4.51,2.440217391304348,4.116875708511572
+2023-08,2026Q1,11,pooled_medium,Pooled medium-horizon inertial Taylor,4.15,2.25,2.61458448765804
+2023-08,2026Q1,11,short_horizon,Short-calibrated inertial Taylor,4.15,2.25,3.9493443522348364
+2023-11,2023Q4,1,pooled_medium,Pooled medium-horizon inertial Taylor,5.55,5.5,5.529999999999999
+2023-11,2023Q4,1,short_horizon,Short-calibrated inertial Taylor,5.55,5.5,5.575
+2023-11,2024Q1,2,pooled_medium,Pooled medium-horizon inertial Taylor,5.63,5.5,5.360499999999999
+2023-11,2024Q1,2,short_horizon,Short-calibrated inertial Taylor,5.63,5.5,5.53375
+2023-11,2024Q2,3,pooled_medium,Pooled medium-horizon inertial Taylor,5.67,5.5,5.0589249999999995
+2023-11,2024Q2,3,short_horizon,Short-calibrated inertial Taylor,5.67,5.5,5.4086875
+2023-11,2024Q3,4,pooled_medium,Pooled medium-horizon inertial Taylor,5.69,5.369565217391305,4.66008625
+2023-11,2024Q3,4,short_horizon,Short-calibrated inertial Taylor,5.69,5.369565217391305,5.182384375
+2023-11,2024Q4,5,pooled_medium,Pooled medium-horizon inertial Taylor,5.66,4.603260869565218,4.2385733125
+2023-11,2024Q4,5,short_horizon,Short-calibrated inertial Taylor,5.66,4.603260869565218,4.93002671875
+2023-11,2025Q1,6,pooled_medium,Pooled medium-horizon inertial Taylor,5.56,4.022222222222222,3.865287315625
+2023-11,2025Q1,6,short_horizon,Short-calibrated inertial Taylor,5.56,4.022222222222222,4.700522710937499
+2023-11,2025Q2,7,pooled_medium,Pooled medium-horizon inertial Taylor,5.42,3.4285714285714284,3.49549421828125
+2023-11,2025Q2,7,short_horizon,Short-calibrated inertial Taylor,5.42,3.4285714285714284,4.475444304296874
+2023-11,2025Q3,8,pooled_medium,Pooled medium-horizon inertial Taylor,5.23,3.135869565217391,3.1736700855390625
+2023-11,2025Q3,8,short_horizon,Short-calibrated inertial Taylor,5.23,3.135869565217391,4.254127658652343
+2023-11,2025Q4,9,pooled_medium,Pooled medium-horizon inertial Taylor,4.95,2.440217391304348,2.922619572708203
+2023-11,2025Q4,9,short_horizon,Short-calibrated inertial Taylor,4.95,2.440217391304348,4.066008509854491
+2023-11,2026Q1,10,pooled_medium,Pooled medium-horizon inertial Taylor,4.62,2.25,2.7317266368019726
+2023-11,2026Q1,10,short_horizon,Short-calibrated inertial Taylor,4.62,2.25,3.9061072333763174

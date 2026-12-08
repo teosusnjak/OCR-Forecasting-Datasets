@@ -1,0 +1,330 @@
+file,release,field,sheet,header_index,col_index,label
+raw/norway/2008-10-29-1.xls,2008-10-29,core,Data1.13,8,6,projected cpi-ate
+raw/norway/2008-10-29-1.xls,2008-10-29,gap,Data1.14b,8,9,output gap
+raw/norway/2008-10-29-1.xls,2008-10-29,headline,Data1.14c,8,10,baseline scenario
+raw/norway/2008-10-29-1.xls,2008-10-29,rate,Data1.14a,8,10,baseline scenario
+raw/norway/2008-12-17-update.xls,2008-12-17,rate,Data3,8,3,new projections as of 17 december 2008
+raw/norway/2009-03-25-1.xls,2009-03-25,core,Data2.9,8,3,cpi-ate projections
+raw/norway/2009-03-25-1.xls,2009-03-25,gap,Data1.15b,8,9,output gap
+raw/norway/2009-03-25-1.xls,2009-03-25,headline,Data1.15c,8,10,baseline scenario
+raw/norway/2009-03-25-1.xls,2009-03-25,rate,Data1.15a,8,10,baseline scenario
+raw/norway/2009-06-17-1.xls,2009-06-17,core,Data2.9,8,3,cpi-ate projections
+raw/norway/2009-06-17-1.xls,2009-06-17,gap,Data1.15b,8,9,output gap
+raw/norway/2009-06-17-1.xls,2009-06-17,headline,Data1.15c,8,10,baseline scenario
+raw/norway/2009-06-17-1.xls,2009-06-17,rate,Data1.15a,8,10,baseline scenario
+raw/norway/2009-10-28-1.xls,2009-10-28,core,Data2.9,8,3,mpr 3/09
+raw/norway/2009-10-28-1.xls,2009-10-28,gap,Data1.13b,8,9,output gap
+raw/norway/2009-10-28-1.xls,2009-10-28,headline,Data1.13c,8,10,baseline scenario
+raw/norway/2009-10-28-1.xls,2009-10-28,rate,Data1.13a,8,10,baseline scenario
+raw/norway/2009-10-28-1.xls,2009-10-28,unemp,Data2.25,8,2,projections
+raw/norway/2010-03-24-1.xlsx,2010-03-24,core,Data2.9,8,3,mpr 1/10
+raw/norway/2010-03-24-1.xlsx,2010-03-24,gap,Data1.12b,8,9,output gap
+raw/norway/2010-03-24-1.xlsx,2010-03-24,headline,Data1.12c,8,10,baseline scenario
+raw/norway/2010-03-24-1.xlsx,2010-03-24,rate,Data1.12a,8,10,baseline scenario
+raw/norway/2010-03-24-1.xlsx,2010-03-24,unemp,Data2.22,8,2,projections
+raw/norway/2010-06-23-1.xls,2010-06-23,core,Data2.12,8,10,mpr 2/10
+raw/norway/2010-06-23-1.xls,2010-06-23,gap,Data1.13b,8,9,output gap
+raw/norway/2010-06-23-1.xls,2010-06-23,headline,Data1.13c,8,10,baseline scenario
+raw/norway/2010-06-23-1.xls,2010-06-23,rate,Data1.13a,8,10,baseline scenario
+raw/norway/2010-06-23-1.xls,2010-06-23,unemp,Data2.26,8,2,projections
+raw/norway/2010-10-27-1.xlsx,2010-10-27,core,Data2.12,8,10,mpr 3/10
+raw/norway/2010-10-27-1.xlsx,2010-10-27,gap,Data1.13b,8,9,output gap
+raw/norway/2010-10-27-1.xlsx,2010-10-27,headline,Data1.13c,8,10,baseline scenario
+raw/norway/2010-10-27-1.xlsx,2010-10-27,rate,Data1.13a,8,10,baseline scenario
+raw/norway/2010-10-27-1.xlsx,2010-10-27,unemp,Data2.26,8,2,projections
+raw/norway/2011-03-16-1.xlsx,2011-03-16,core,Data2.15,8,10,mpr 1/11
+raw/norway/2011-03-16-1.xlsx,2011-03-16,gap,Data1.16b,8,9,output gap
+raw/norway/2011-03-16-1.xlsx,2011-03-16,headline,Data1.16c,8,10,baseline scenario
+raw/norway/2011-03-16-1.xlsx,2011-03-16,rate,Data1.16a,8,10,baseline scenario
+raw/norway/2011-03-16-1.xlsx,2011-03-16,unemp,Data2.28,8,2,projections
+raw/norway/2011-06-22-1.xlsx,2011-06-22,core,Data2.15,8,10,mpr 2/11
+raw/norway/2011-06-22-1.xlsx,2011-06-22,gap,Data1.13b,8,9,output gap
+raw/norway/2011-06-22-1.xlsx,2011-06-22,headline,Data1.13c,8,10,baseline scenario
+raw/norway/2011-06-22-1.xlsx,2011-06-22,rate,Data1.13a,8,10,baseline scenario
+raw/norway/2011-06-22-1.xlsx,2011-06-22,unemp,Data2.29,8,2,projections
+raw/norway/2011-10-19-1.xlsx,2011-10-19,core,Data2.15,8,10,mpr 3/11
+raw/norway/2011-10-19-1.xlsx,2011-10-19,gap,Data1.14b,8,9,output gap
+raw/norway/2011-10-19-1.xlsx,2011-10-19,headline,Data1.14c,8,10,baseline scenario
+raw/norway/2011-10-19-1.xlsx,2011-10-19,rate,Data1.14a,8,10,baseline scenario
+raw/norway/2011-10-19-1.xlsx,2011-10-19,unemp,Data2.29,8,2,projections
+raw/norway/2012-03-14-1.xlsx,2012-03-14,core,Data2.15,8,10,mpr 1/12
+raw/norway/2012-03-14-1.xlsx,2012-03-14,gap,Data1.13b,8,9,output gap
+raw/norway/2012-03-14-1.xlsx,2012-03-14,headline,Data1.13c,8,10,baseline scenario
+raw/norway/2012-03-14-1.xlsx,2012-03-14,rate,Data1.13a,8,10,baseline scenario
+raw/norway/2012-03-14-1.xlsx,2012-03-14,unemp,Data2.29,8,2,projections
+raw/norway/2012-06-20-1.xlsx,2012-06-20,core,Data2.14,8,10,mpr 2/12
+raw/norway/2012-06-20-1.xlsx,2012-06-20,gap,Data1.16b,8,9,output gap
+raw/norway/2012-06-20-1.xlsx,2012-06-20,headline,Data1.16c,8,10,baseline scenario
+raw/norway/2012-06-20-1.xlsx,2012-06-20,rate,Data1.16a,8,10,baseline scenario
+raw/norway/2012-06-20-1.xlsx,2012-06-20,unemp,Data2.27,8,2,projections
+raw/norway/2012-10-31-1.xlsx,2012-10-31,core,Data2.14,8,10,mpr 3/12
+raw/norway/2012-10-31-1.xlsx,2012-10-31,gap,Data1.15b,8,9,output gap
+raw/norway/2012-10-31-1.xlsx,2012-10-31,headline,Data1.15c,8,10,baseline scenario
+raw/norway/2012-10-31-1.xlsx,2012-10-31,rate,Data1.15a,8,10,baseline scenario
+raw/norway/2013-03-14-1.xlsx,2013-03-14,core,Data3.24,8,10,mpr 1/13
+raw/norway/2013-03-14-1.xlsx,2013-03-14,gap,Data1.10b,8,5,projected output gap
+raw/norway/2013-03-14-1.xlsx,2013-03-14,headline,Data1.10c,8,5,cpi
+raw/norway/2013-03-14-1.xlsx,2013-03-14,rate,Data1.10a,8,5,key policy rate
+raw/norway/2013-06-20-1.xlsx,2013-06-20,core,Data1.11d,8,5,cpi-ate
+raw/norway/2013-06-20-1.xlsx,2013-06-20,gap,Data1.11b,8,5,projected output gap
+raw/norway/2013-06-20-1.xlsx,2013-06-20,headline,Data1.11c,8,5,cpi
+raw/norway/2013-06-20-1.xlsx,2013-06-20,rate,Data1.11a,8,5,key policy rate
+raw/norway/2013-09-19-1.xlsx,2013-09-19,core,Data1.14d,8,5,cpi-ate
+raw/norway/2013-09-19-1.xlsx,2013-09-19,gap,Data1.14b,8,5,projected output gap
+raw/norway/2013-09-19-1.xlsx,2013-09-19,headline,Data1.14c,8,5,cpi
+raw/norway/2013-09-19-1.xlsx,2013-09-19,rate,Data1.14a,8,5,key policy rate
+raw/norway/2013-12-05-1.xlsx,2013-12-05,core,Data1.11d,8,5,cpi-ate
+raw/norway/2013-12-05-1.xlsx,2013-12-05,gap,Data1.11b,8,5,projected output gap
+raw/norway/2013-12-05-1.xlsx,2013-12-05,headline,Data1.11c,8,5,cpi
+raw/norway/2013-12-05-1.xlsx,2013-12-05,rate,Data1.11a,8,5,key policy rate
+raw/norway/2014-03-27-1.xlsx,2014-03-27,core,Data2.4d,8,5,cpi-ate
+raw/norway/2014-03-27-1.xlsx,2014-03-27,gap,Data2.4b,8,5,projected output gap
+raw/norway/2014-03-27-1.xlsx,2014-03-27,headline,Data2.4c,8,5,cpi
+raw/norway/2014-03-27-1.xlsx,2014-03-27,rate,Data2.4a,8,5,key policy rate
+raw/norway/2014-06-19-1.xlsx,2014-06-19,core,Data2.3d,8,5,cpi-ate
+raw/norway/2014-06-19-1.xlsx,2014-06-19,gap,Data2.3b,8,5,projected output gap
+raw/norway/2014-06-19-1.xlsx,2014-06-19,headline,Data2.3c,8,5,cpi
+raw/norway/2014-06-19-1.xlsx,2014-06-19,rate,Data2.3a,8,5,key policy rate
+raw/norway/2014-06-19-1.xlsx,2014-06-19,unemp,Data1.11,8,3,projections nav
+raw/norway/2014-09-18-1.xlsx,2014-09-18,core,Data2.3d,8,5,cpi-ate
+raw/norway/2014-09-18-1.xlsx,2014-09-18,gap,Data2.3b,8,5,projected output gap
+raw/norway/2014-09-18-1.xlsx,2014-09-18,headline,Data2.3c,8,5,cpi
+raw/norway/2014-09-18-1.xlsx,2014-09-18,rate,Data2.3a,8,5,key policy rate
+raw/norway/2014-09-18-1.xlsx,2014-09-18,unemp,Data1.11,8,3,projections nav
+raw/norway/2014-12-11-1.xlsx,2014-12-11,core,Data2.7d,8,5,cpi-ate
+raw/norway/2014-12-11-1.xlsx,2014-12-11,gap,Data2.7b,8,5,projected output gap
+raw/norway/2014-12-11-1.xlsx,2014-12-11,headline,Data2.7c,8,5,cpi
+raw/norway/2014-12-11-1.xlsx,2014-12-11,rate,Data2.7a,8,5,key policy rate
+raw/norway/2015-03-19-1.xlsx,2015-03-19,core,Data2.4d,8,5,cpi-ate
+raw/norway/2015-03-19-1.xlsx,2015-03-19,gap,Data2.4b,8,5,projected output gap
+raw/norway/2015-03-19-1.xlsx,2015-03-19,headline,Data2.4c,8,5,cpi
+raw/norway/2015-03-19-1.xlsx,2015-03-19,rate,Data2.4a,8,5,key policy rate
+raw/norway/2015-03-19-1.xlsx,2015-03-19,unemp,Data1.18,8,2,"nav,projections"
+raw/norway/2015-06-18-1.xlsx,2015-06-18,core,Data2.5d,8,5,cpi-ate
+raw/norway/2015-06-18-1.xlsx,2015-06-18,gap,Data2.5b,8,5,projected output gap
+raw/norway/2015-06-18-1.xlsx,2015-06-18,headline,Data2.5c,8,5,cpi
+raw/norway/2015-06-18-1.xlsx,2015-06-18,rate,Data2.5a,8,5,key policy rate
+raw/norway/2015-06-18-1.xlsx,2015-06-18,unemp,Data2.9,8,1,mpr 2/15
+raw/norway/2015-09-24-1.xlsx,2015-09-24,core,Data2.4d,8,5,cpi-ate
+raw/norway/2015-09-24-1.xlsx,2015-09-24,gap,Data2.4b,8,5,projected output gap
+raw/norway/2015-09-24-1.xlsx,2015-09-24,headline,Data2.4c,8,5,cpi
+raw/norway/2015-09-24-1.xlsx,2015-09-24,rate,Data2.4a,8,5,key policy rate
+raw/norway/2015-09-24-1.xlsx,2015-09-24,unemp,Data2.8,8,1,mpr 3/15
+raw/norway/2015-12-17-1.xlsx,2015-12-17,core,Data2.4d,8,5,cpi-ate
+raw/norway/2015-12-17-1.xlsx,2015-12-17,gap,Data2.4b,8,5,projected output gap
+raw/norway/2015-12-17-1.xlsx,2015-12-17,headline,Data2.4c,8,5,cpi
+raw/norway/2015-12-17-1.xlsx,2015-12-17,rate,Data2.4a,8,5,key policy rate
+raw/norway/2015-12-17-1.xlsx,2015-12-17,unemp,Data2.8,8,1,mpr 4/15
+raw/norway/2016-03-17-1.xlsx,2016-03-17,core,Data2.4d,8,5,cpi-ate
+raw/norway/2016-03-17-1.xlsx,2016-03-17,gap,Data2.4b,8,5,output gap
+raw/norway/2016-03-17-1.xlsx,2016-03-17,headline,Data2.4c,8,5,cpi
+raw/norway/2016-03-17-1.xlsx,2016-03-17,rate,Data2.4a,8,5,key policy rate
+raw/norway/2016-03-17-1.xlsx,2016-03-17,unemp,Data2.6,8,2,mpr 1/16
+raw/norway/2016-06-23-1.xlsx,2016-06-23,core,Data2.4d,8,5,cpi-ate
+raw/norway/2016-06-23-1.xlsx,2016-06-23,gap,Data2.4b,8,5,output gap
+raw/norway/2016-06-23-1.xlsx,2016-06-23,headline,Data2.4c,8,5,cpi
+raw/norway/2016-06-23-1.xlsx,2016-06-23,rate,Data2.4a,8,5,key policy rate
+raw/norway/2016-06-23-1.xlsx,2016-06-23,unemp,Data2.7,8,2,mpr 2/16
+raw/norway/2016-09-22-1.xlsx,2016-09-22,core,Data2.4d,8,5,cpi-ate
+raw/norway/2016-09-22-1.xlsx,2016-09-22,gap,Data2.4b,8,5,output gap
+raw/norway/2016-09-22-1.xlsx,2016-09-22,headline,Data2.4c,8,5,cpi
+raw/norway/2016-09-22-1.xlsx,2016-09-22,rate,Data2.4a,8,5,key policy rate
+raw/norway/2016-09-22-1.xlsx,2016-09-22,unemp,Data2.8,8,4,nav mpr 3/16
+raw/norway/2016-12-15-1.xlsx,2016-12-15,core,Data2.2d,8,5,cpi-ate
+raw/norway/2016-12-15-1.xlsx,2016-12-15,gap,Data2.2b,8,5,output gap
+raw/norway/2016-12-15-1.xlsx,2016-12-15,headline,Data2.2c,8,5,cpi
+raw/norway/2016-12-15-1.xlsx,2016-12-15,rate,Data2.2a,8,5,key policy rate
+raw/norway/2016-12-15-1.xlsx,2016-12-15,unemp,Data2.10,8,3,nav mpr 4/16
+raw/norway/2017-03-16-1.xlsx,2017-03-16,core,Data1.1d,8,2,cpi-ate
+raw/norway/2017-03-16-1.xlsx,2017-03-16,gap,Data1.1b,8,2,projections mpr 1/17
+raw/norway/2017-03-16-1.xlsx,2017-03-16,headline,Data1.1c,8,2,cpi
+raw/norway/2017-03-16-1.xlsx,2017-03-16,rate,Data1.1a,8,2,key policy rate
+raw/norway/2017-03-16-1.xlsx,2017-03-16,unemp,Data1.13,8,3,nav
+raw/norway/2017-06-22-1.xlsx,2017-06-22,core,Data1.1d,8,2,cpi-ate
+raw/norway/2017-06-22-1.xlsx,2017-06-22,gap,Data4.4b,8,5,output gap
+raw/norway/2017-06-22-1.xlsx,2017-06-22,headline,Data1.1c,8,2,cpi
+raw/norway/2017-06-22-1.xlsx,2017-06-22,rate,Data1.1a,8,2,key policy rate
+raw/norway/2017-06-22-1.xlsx,2017-06-22,unemp,Data1.12,8,2,nav
+raw/norway/2017-09-21-1.xlsx,2017-09-21,core,Data1.1d,8,2,cpi-ate
+raw/norway/2017-09-21-1.xlsx,2017-09-21,gap,Data4.4b,8,1,output gap
+raw/norway/2017-09-21-1.xlsx,2017-09-21,headline,Data1.1c,8,2,cpi
+raw/norway/2017-09-21-1.xlsx,2017-09-21,rate,Data1.1a,8,2,key policy rate
+raw/norway/2017-09-21-1.xlsx,2017-09-21,unemp,Data1.12,8,3,nav mpr 3/17
+raw/norway/2017-12-14-1.xlsx,2017-12-14,core,Data1.1d,8,2,cpi-ate
+raw/norway/2017-12-14-1.xlsx,2017-12-14,gap,Data1.1b,8,2,output gap
+raw/norway/2017-12-14-1.xlsx,2017-12-14,headline,Data1.1c,8,2,cpi
+raw/norway/2017-12-14-1.xlsx,2017-12-14,rate,Data1.1a,8,2,key policy rate
+raw/norway/2017-12-14-1.xlsx,2017-12-14,unemp,Data1.11,8,3,nav
+raw/norway/2018-03-15-1.xlsx,2018-03-15,core,Data1.1d,8,2,cpi-ate
+raw/norway/2018-03-15-1.xlsx,2018-03-15,gap,Data1.1b,8,2,output gap
+raw/norway/2018-03-15-1.xlsx,2018-03-15,headline,Data1.1c,8,2,cpi
+raw/norway/2018-03-15-1.xlsx,2018-03-15,rate,Data1.1a,8,2,key policy rate
+raw/norway/2018-03-15-1.xlsx,2018-03-15,unemp,Data1.13,8,3,nav
+raw/norway/2018-06-21-1.xlsx,2018-06-21,core,Data1.1d,8,2,cpi-ate
+raw/norway/2018-06-21-1.xlsx,2018-06-21,gap,Data1.1b,8,2,output gap
+raw/norway/2018-06-21-1.xlsx,2018-06-21,headline,Data1.1c,8,2,cpi
+raw/norway/2018-06-21-1.xlsx,2018-06-21,rate,Data1.1a,8,2,key policy rate
+raw/norway/2018-06-21-1.xlsx,2018-06-21,unemp,Data1.11,8,2,nav
+raw/norway/2018-09-20-1.xlsx,2018-09-20,core,Data1.1d,8,2,cpi-ate
+raw/norway/2018-09-20-1.xlsx,2018-09-20,gap,Data1.1b,8,2,output gap
+raw/norway/2018-09-20-1.xlsx,2018-09-20,headline,Data1.1c,8,2,cpi
+raw/norway/2018-09-20-1.xlsx,2018-09-20,rate,Data1.1a,8,2,key policy rate
+raw/norway/2018-09-20-1.xlsx,2018-09-20,unemp,Data1.11,8,3,nav
+raw/norway/2018-12-13-1.xlsx,2018-12-13,core,Data1.1d,8,2,cpi-ate
+raw/norway/2018-12-13-1.xlsx,2018-12-13,gap,Data1.1b,8,2,output gap
+raw/norway/2018-12-13-1.xlsx,2018-12-13,headline,Data1.1c,8,2,cpi
+raw/norway/2018-12-13-1.xlsx,2018-12-13,rate,Data1.1a,8,2,key policy rate
+raw/norway/2018-12-13-1.xlsx,2018-12-13,unemp,Data1.12,8,2,nav
+raw/norway/2019-03-21-1.xlsx,2019-03-21,core,Data1.1d,8,2,cpi-ate
+raw/norway/2019-03-21-1.xlsx,2019-03-21,gap,Data1.1b,8,2,output gap
+raw/norway/2019-03-21-1.xlsx,2019-03-21,headline,Data1.1c,8,2,cpi
+raw/norway/2019-03-21-1.xlsx,2019-03-21,rate,Data1.1a,8,2,key policy rate
+raw/norway/2019-03-21-1.xlsx,2019-03-21,unemp,Data1.12,8,4,nav
+raw/norway/2019-06-20-1.xlsx,2019-06-20,core,Data1.1d,8,2,cpi-ate
+raw/norway/2019-06-20-1.xlsx,2019-06-20,gap,Data1.1b,8,2,output gap
+raw/norway/2019-06-20-1.xlsx,2019-06-20,headline,Data1.1c,8,2,cpi
+raw/norway/2019-06-20-1.xlsx,2019-06-20,rate,Data1.1a,8,2,key policy rate
+raw/norway/2019-06-20-1.xlsx,2019-06-20,unemp,Data1.12,8,4,nav
+raw/norway/2019-09-19-1.xlsx,2019-09-19,core,Data1.1d,8,3,cpi-ate
+raw/norway/2019-09-19-1.xlsx,2019-09-19,gap,Data1.1b,8,2,output gap
+raw/norway/2019-09-19-1.xlsx,2019-09-19,headline,Data1.1c,8,3,cpi
+raw/norway/2019-09-19-1.xlsx,2019-09-19,rate,Data1.1a,8,2,key policy rate
+raw/norway/2019-09-19-1.xlsx,2019-09-19,unemp,Data1.12,8,4,nav
+raw/norway/2019-12-19-1.xlsx,2019-12-19,core,Data1.1d,8,3,cpi-ate
+raw/norway/2019-12-19-1.xlsx,2019-12-19,gap,Data1.1b,8,2,output gap
+raw/norway/2019-12-19-1.xlsx,2019-12-19,headline,Data1.1c,8,3,cpi
+raw/norway/2019-12-19-1.xlsx,2019-12-19,rate,Data1.1a,8,2,policy rate
+raw/norway/2019-12-19-1.xlsx,2019-12-19,unemp,Data1.10,8,4,nav
+raw/norway/2020-03-13-1.xlsx,2020-03-13,core,Data 1d,8,3,cpi-ate
+raw/norway/2020-03-13-1.xlsx,2020-03-13,gap,Data 1b,8,2,output gap
+raw/norway/2020-03-13-1.xlsx,2020-03-13,headline,Data 1c,8,3,cpi
+raw/norway/2020-03-13-1.xlsx,2020-03-13,rate,Data 1a,8,2,key policy rate
+raw/norway/2020-05-07-1.xlsx,2020-05-07,core,Data Fd,8,4,cpi-ate
+raw/norway/2020-05-07-1.xlsx,2020-05-07,gap,Data 3.8,8,2,norges bank's estimate
+raw/norway/2020-05-07-1.xlsx,2020-05-07,headline,Data Fc,8,4,cpi
+raw/norway/2020-05-07-1.xlsx,2020-05-07,rate,Data 2.2,8,1,policy rate
+raw/norway/2020-05-07-1.xlsx,2020-05-07,unemp,Data 3.7,8,2,projections monetary policy meeting may 2020
+raw/norway/2020-06-18-1.xlsx,2020-06-18,core,Data Fd,9,3,cpi-ate
+raw/norway/2020-06-18-1.xlsx,2020-06-18,gap,Data Fb,8,2,norges bank's estimate
+raw/norway/2020-06-18-1.xlsx,2020-06-18,headline,Data Fc,8,3,cpi
+raw/norway/2020-06-18-1.xlsx,2020-06-18,rate,Data Fa,10,2,policy rate
+raw/norway/2020-06-18-1.xlsx,2020-06-18,unemp,Data 3.11,8,2,unemployment
+raw/norway/2020-09-24-1.xlsx,2020-09-24,core,Data Ed,8,3,cpi-ate
+raw/norway/2020-09-24-1.xlsx,2020-09-24,gap,Data Eb,8,2,norges bank's estimate
+raw/norway/2020-09-24-1.xlsx,2020-09-24,headline,Data Ec,8,3,cpi
+raw/norway/2020-09-24-1.xlsx,2020-09-24,rate,Data Ea,8,2,policy rate
+raw/norway/2020-09-24-1.xlsx,2020-09-24,unemp,Data 3.1,8,1,unemployment (l.h.s.)
+raw/norway/2020-12-17-1.xlsx,2020-12-17,core,Data Ed,8,3,cpi-ate
+raw/norway/2020-12-17-1.xlsx,2020-12-17,gap,Data Eb,8,2,norges bank's estimate
+raw/norway/2020-12-17-1.xlsx,2020-12-17,headline,Data Ec,8,3,cpi
+raw/norway/2020-12-17-1.xlsx,2020-12-17,rate,Data Ea,8,2,key policy rate
+raw/norway/2021-03-18-1.xlsx,2021-03-18,core,Data F,8,7,cpi-ate
+raw/norway/2021-03-18-1.xlsx,2021-03-18,gap,Data F,8,3,output gap
+raw/norway/2021-03-18-1.xlsx,2021-03-18,headline,Data F,8,5,cpi
+raw/norway/2021-03-18-1.xlsx,2021-03-18,rate,Data F,8,1,policy rate
+raw/norway/2021-03-18-1.xlsx,2021-03-18,unemp,Data 3.10,8,1,registered unemployment
+raw/norway/2021-06-17-1.xlsx,2021-06-17,core,Data F,8,7,cpi-ate
+raw/norway/2021-06-17-1.xlsx,2021-06-17,gap,Data F,8,3,output gap
+raw/norway/2021-06-17-1.xlsx,2021-06-17,headline,Data F,8,5,cpi
+raw/norway/2021-06-17-1.xlsx,2021-06-17,rate,Data F,8,1,policy rate
+raw/norway/2021-06-17-1.xlsx,2021-06-17,unemp,Data 3.12,8,1,registered unemployment
+raw/norway/2021-09-23-1.xlsx,2021-09-23,core,Data F,8,7,cpi-ate
+raw/norway/2021-09-23-1.xlsx,2021-09-23,gap,Data F,8,3,output gap
+raw/norway/2021-09-23-1.xlsx,2021-09-23,headline,Data F,8,5,cpi
+raw/norway/2021-09-23-1.xlsx,2021-09-23,rate,Data F,8,1,policy rate
+raw/norway/2021-09-23-1.xlsx,2021-09-23,unemp,Data 3.13,8,1,registered unemployment
+raw/norway/2021-12-16-1.xlsx,2021-12-16,core,Data F,8,8,cpi-ate
+raw/norway/2021-12-16-1.xlsx,2021-12-16,gap,Data F,8,4,output gap
+raw/norway/2021-12-16-1.xlsx,2021-12-16,headline,Data F,8,6,cpi
+raw/norway/2021-12-16-1.xlsx,2021-12-16,rate,Data F,8,2,policy rate
+raw/norway/2021-12-16-1.xlsx,2021-12-16,unemp,Data 3.10,8,2,registered unemployment
+raw/norway/2022-03-24-1.xlsx,2022-03-24,core,Data F,8,8,cpi-ate
+raw/norway/2022-03-24-1.xlsx,2022-03-24,gap,Data F,8,4,output gap
+raw/norway/2022-03-24-1.xlsx,2022-03-24,headline,Data F,8,6,cpi
+raw/norway/2022-03-24-1.xlsx,2022-03-24,rate,Data F,8,2,policy rate
+raw/norway/2022-03-24-1.xlsx,2022-03-24,unemp,Data 3.12,8,2,registered unemployment
+raw/norway/2022-06-23-1.xlsx,2022-06-23,core,Data F,8,7,cpi-ate
+raw/norway/2022-06-23-1.xlsx,2022-06-23,gap,Data F,8,3,output gap
+raw/norway/2022-06-23-1.xlsx,2022-06-23,headline,Data F,8,5,cpi
+raw/norway/2022-06-23-1.xlsx,2022-06-23,rate,Data F,8,1,policy rate
+raw/norway/2022-06-23-1.xlsx,2022-06-23,unemp,Data 3.12,8,2,projections mpr 2/22
+raw/norway/2022-09-22-1.xlsx,2022-09-22,core,Data F,8,7,cpi-ate
+raw/norway/2022-09-22-1.xlsx,2022-09-22,gap,Data F,8,3,output gap
+raw/norway/2022-09-22-1.xlsx,2022-09-22,headline,Data F,8,5,cpi
+raw/norway/2022-09-22-1.xlsx,2022-09-22,rate,Data F,8,1,policy rate
+raw/norway/2022-09-22-1.xlsx,2022-09-22,unemp,Data 3.14,8,1,registered unemplyed
+raw/norway/2022-12-15-1.xlsx,2022-12-15,core,Data F,8,7,cpi-ate
+raw/norway/2022-12-15-1.xlsx,2022-12-15,gap,Data F,8,3,output gap
+raw/norway/2022-12-15-1.xlsx,2022-12-15,headline,Data F,8,5,cpi
+raw/norway/2022-12-15-1.xlsx,2022-12-15,rate,Data F,8,1,policy rate
+raw/norway/2022-12-15-1.xlsx,2022-12-15,unemp,Data 3.13,8,2,projections mpr 4/22
+raw/norway/2023-03-23-1.xlsx,2023-03-23,core,Data G,3,7,cpi-ate mpr 1/23
+raw/norway/2023-03-23-1.xlsx,2023-03-23,gap,Data G,3,3,output gap mpr 1/23
+raw/norway/2023-03-23-1.xlsx,2023-03-23,headline,Data G,3,5,cpi mpr 1/23
+raw/norway/2023-03-23-1.xlsx,2023-03-23,rate,Data G,3,1,policy rate mpr 1/23
+raw/norway/2023-03-23-1.xlsx,2023-03-23,unemp,Data 3.13,3,1,registered unemployed. projections mpr 1/23
+raw/norway/2023-06-22-1.xlsx,2023-06-22,core,Data F,3,7,cpi-ate mpr 2/23
+raw/norway/2023-06-22-1.xlsx,2023-06-22,gap,Data F,3,3,output gap mpr 2/23
+raw/norway/2023-06-22-1.xlsx,2023-06-22,headline,Data F,3,5,cpi mpr 2/23
+raw/norway/2023-06-22-1.xlsx,2023-06-22,rate,Data F,3,1,policy rate mpr 2/23
+raw/norway/2023-06-22-1.xlsx,2023-06-22,unemp,Data 3.14,3,1,registered unemployment. projections mpr 2/23
+raw/norway/2023-12-14-1.xlsx,2023-12-14,core,Data F,3,7,cpi-ate mpr 4/23
+raw/norway/2023-12-14-1.xlsx,2023-12-14,gap,Data F,3,3,output gap mpr 4/23
+raw/norway/2023-12-14-1.xlsx,2023-12-14,headline,Data F,3,5,cpi mpr 4/23
+raw/norway/2023-12-14-1.xlsx,2023-12-14,rate,Data F,3,1,policy rate mpr 4/23
+raw/norway/2023-12-14-1.xlsx,2023-12-14,unemp,Data 3.14,3,1,unemployment
+raw/norway/2024-03-21-1.xlsx,2024-03-21,core,Data F,3,7,cpi-ate mpr 1/24
+raw/norway/2024-03-21-1.xlsx,2024-03-21,gap,Data F,3,3,output gap mpr 1/24
+raw/norway/2024-03-21-1.xlsx,2024-03-21,headline,Data F,3,5,cpi mpr 1/24
+raw/norway/2024-03-21-1.xlsx,2024-03-21,rate,Data F,3,1,policy rate mpr 1/24
+raw/norway/2024-03-21-1.xlsx,2024-03-21,unemp,Data 3.13,3,2,unemployment
+raw/norway/2024-06-20-1.xlsx,2024-06-20,core,Data F,3,9,cpi-ate
+raw/norway/2024-06-20-1.xlsx,2024-06-20,gap,Data F,3,4,output gap
+raw/norway/2024-06-20-1.xlsx,2024-06-20,headline,Data F,3,7,cpi
+raw/norway/2024-06-20-1.xlsx,2024-06-20,rate,Data F,3,2,policy rate
+raw/norway/2024-06-20-1.xlsx,2024-06-20,unemp,Data 3.11,3,1,total unemployment
+raw/norway/2024-09-19-1.xlsx,2024-09-19,core,Data E,3,7,cpi-ate
+raw/norway/2024-09-19-1.xlsx,2024-09-19,gap,Data E,3,3,output gap
+raw/norway/2024-09-19-1.xlsx,2024-09-19,headline,Data E,3,5,cpi
+raw/norway/2024-09-19-1.xlsx,2024-09-19,rate,Data E,3,1,policy rate
+raw/norway/2024-09-19-1.xlsx,2024-09-19,unemp,Data 3.8,3,1,total unemployment
+raw/norway/2024-12-19-3.xlsx,2024-12-19,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2024-12-19-3.xlsx,2024-12-19,gap,Data A,9,3,output gap
+raw/norway/2024-12-19-3.xlsx,2024-12-19,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2024-12-19-3.xlsx,2024-12-19,rate,Data A,9,1,policy rate (level)
+raw/norway/2024-12-19-3.xlsx,2024-12-19,unemp,Data G,9,1,total registered unemployment (rate)
+raw/norway/2025-03-27-1.xlsx,2025-03-27,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2025-03-27-1.xlsx,2025-03-27,gap,Data A,9,3,output gap
+raw/norway/2025-03-27-1.xlsx,2025-03-27,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2025-03-27-1.xlsx,2025-03-27,rate,Data A,9,1,policy rate (level)
+raw/norway/2025-03-27-1.xlsx,2025-03-27,unemp,Data G,9,1,total registered unemployment
+raw/norway/data-mpr-2-25.xlsx,2025-06-19,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/data-mpr-2-25.xlsx,2025-06-19,gap,Data A,9,3,output gap
+raw/norway/data-mpr-2-25.xlsx,2025-06-19,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/data-mpr-2-25.xlsx,2025-06-19,rate,Data A,9,1,policy rate (level)
+raw/norway/data-mpr-2-25.xlsx,2025-06-19,unemp,Data G,11,1,total registered unemployment
+raw/norway/2025-09-18-1.xlsx,2025-09-18,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2025-09-18-1.xlsx,2025-09-18,gap,Data A,9,3,output gap
+raw/norway/2025-09-18-1.xlsx,2025-09-18,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2025-09-18-1.xlsx,2025-09-18,rate,Data A,9,1,policy rate (level)
+raw/norway/2025-09-18-1.xlsx,2025-09-18,unemp,Data G,9,1,total registered unemployment
+raw/norway/2025-12-18-1.xlsx,2025-12-18,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2025-12-18-1.xlsx,2025-12-18,gap,Data A,9,3,output gap
+raw/norway/2025-12-18-1.xlsx,2025-12-18,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2025-12-18-1.xlsx,2025-12-18,rate,Data A,9,1,policy rate (level)
+raw/norway/2025-12-18-1.xlsx,2025-12-18,unemp,Data G,9,1,total registered unemployment
+raw/norway/2026-03-26-1.xlsx,2026-03-26,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2026-03-26-1.xlsx,2026-03-26,gap,Data A,9,3,output gap
+raw/norway/2026-03-26-1.xlsx,2026-03-26,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2026-03-26-1.xlsx,2026-03-26,rate,Data A,9,1,policy rate (level)
+raw/norway/2026-03-26-1.xlsx,2026-03-26,unemp,Data G,9,1,total registered unemployment
+raw/norway/2026-06-18-1.xlsx,2026-06-18,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2026-06-18-1.xlsx,2026-06-18,gap,Data A,9,3,output gap
+raw/norway/2026-06-18-1.xlsx,2026-06-18,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2026-06-18-1.xlsx,2026-06-18,rate,Data A,9,1,policy rate (level)
+raw/norway/2026-06-18-1.xlsx,2026-06-18,unemp,Data G,9,1,total registered unemployment
+raw/norway/2026-09-24-1.xlsx,2026-09-24,core,Data A,9,7,"cpi-ate, four-quarter change"
+raw/norway/2026-09-24-1.xlsx,2026-09-24,gap,Data A,9,3,output gap
+raw/norway/2026-09-24-1.xlsx,2026-09-24,headline,Data A,9,5,"cpi, four-quarter change"
+raw/norway/2026-09-24-1.xlsx,2026-09-24,rate,Data A,9,1,policy rate (level)
+raw/norway/2026-09-24-1.xlsx,2026-09-24,unemp,Data G,9,1,total registered unemployment
